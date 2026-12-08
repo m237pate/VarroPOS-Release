@@ -1,0 +1,41 @@
+{
+  "schema": "varropos.release.fingerprints/1",
+  "product": "varropos",
+  "flavor": "store",
+  "version": "1.0.27",
+  "gitSha": "07c7e405",
+  "generatedAt": "2026-12-08T19:55:09.385Z",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "name": "VarroPOS Setup 1.0.27.exe",
+      "kind": "windows-installer",
+      "size": 158387355,
+      "sha256": "9c3a01c0c7ef379e4c05a3da7e28252f6b7c33f32ffa2d0eb3b8d264f694a360"
+    },
+    {
+      "name": "VarroPOS-1.0.27-arm64.dmg",
+      "kind": "mac-installer-arm64",
+      "size": 218126157,
+      "sha256": "309c760f40ec336f5d3c95c7b1f58cdee4003bac29a2af2c46b550f94ba3cd50"
+    },
+    {
+      "name": "VarroPOS-1.0.27.dmg",
+      "kind": "mac-installer-x64",
+      "size": 223612876,
+      "sha256": "054bf09a3fb032ef27e8c259e1f5c0dbf041debef001d1b5c317e15ca3dee3c3"
+    },
+    {
+      "name": "VarroPOS Setup 1.0.27.exe.blockmap",
+      "kind": "windows-update-blockmap",
+      "size": 166567,
+      "sha256": "0e647d9410b3737810ce64bb0692b27db3d08d233fd3661a37a31556841d45b2"
+    },
+    {
+      "name": "latest.yml",
+      "kind": "windows-update-feed",
+      "size": 348,
+      "sha256": "4096b24253a4e4d30c0a8e974ebeb00b20f9d2eb3cee37bdfa6f4f00a9e1054f"
+    }
+  ]
+}

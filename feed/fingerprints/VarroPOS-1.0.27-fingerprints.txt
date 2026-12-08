@@ -1,0 +1,48 @@
+VarroPOS 1.0.27 · 07c7e405 — installer fingerprints (SHA-256)
+Listed: 2026-12-08T19:55:09.385Z
+Signature: signed with update key varro-2026-09-12-a. Check it: node scripts/release-fingerprints.js verify <this list's .json>
+
+Is this the real installer? Run ONE line for the file, with the full path to it.
+It must print MATCH. NO MATCH: re-type the value once; still NO MATCH -> STOP, do not run it, call.
+Get the value from the owner (phone/text) or the printed checklist — NEVER from a file on the same stick.
+Card: KRM Owner Files/Owner MD Files/Build-Packaging/IS-THIS-THE-REAL-INSTALLER.md
+
+VarroPOS Setup 1.0.27.exe
+  Windows installer, 158,387,355 bytes
+  sha256 : 9c3a01c0c7ef379e4c05a3da7e28252f6b7c33f32ffa2d0eb3b8d264f694a360
+  to read: 9c3a01c0 c7ef379e 4c05a3da 7e28252f 6b7c33f3 2ffa2d0e b3b8d264 f694a360
+  Windows PowerShell: if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'VarroPOS Setup 1.0.27.exe').Hash -eq '9c3a01c0c7ef379e4c05a3da7e28252f6b7c33f32ffa2d0eb3b8d264f694a360') { 'MATCH' } else { 'NO MATCH' }
+  Windows cmd:        certutil -hashfile "VarroPOS Setup 1.0.27.exe" SHA256 | findstr /x /i /c:"9c3a01c0c7ef379e4c05a3da7e28252f6b7c33f32ffa2d0eb3b8d264f694a360" >nul && echo MATCH || echo NO MATCH
+  Mac Terminal:       [ "$(shasum -a 256 'VarroPOS Setup 1.0.27.exe' | cut -c1-64)" = '9c3a01c0c7ef379e4c05a3da7e28252f6b7c33f32ffa2d0eb3b8d264f694a360' ] && echo MATCH || echo 'NO MATCH'
+
+VarroPOS-1.0.27-arm64.dmg
+  Mac installer (Apple Silicon), 218,126,157 bytes
+  sha256 : 309c760f40ec336f5d3c95c7b1f58cdee4003bac29a2af2c46b550f94ba3cd50
+  to read: 309c760f 40ec336f 5d3c95c7 b1f58cde e4003bac 29a2af2c 46b550f9 4ba3cd50
+  Windows PowerShell: if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'VarroPOS-1.0.27-arm64.dmg').Hash -eq '309c760f40ec336f5d3c95c7b1f58cdee4003bac29a2af2c46b550f94ba3cd50') { 'MATCH' } else { 'NO MATCH' }
+  Windows cmd:        certutil -hashfile "VarroPOS-1.0.27-arm64.dmg" SHA256 | findstr /x /i /c:"309c760f40ec336f5d3c95c7b1f58cdee4003bac29a2af2c46b550f94ba3cd50" >nul && echo MATCH || echo NO MATCH
+  Mac Terminal:       [ "$(shasum -a 256 'VarroPOS-1.0.27-arm64.dmg' | cut -c1-64)" = '309c760f40ec336f5d3c95c7b1f58cdee4003bac29a2af2c46b550f94ba3cd50' ] && echo MATCH || echo 'NO MATCH'
+
+VarroPOS-1.0.27.dmg
+  Mac installer (Intel), 223,612,876 bytes
+  sha256 : 054bf09a3fb032ef27e8c259e1f5c0dbf041debef001d1b5c317e15ca3dee3c3
+  to read: 054bf09a 3fb032ef 27e8c259 e1f5c0db f041debe f001d1b5 c317e15c a3dee3c3
+  Windows PowerShell: if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'VarroPOS-1.0.27.dmg').Hash -eq '054bf09a3fb032ef27e8c259e1f5c0dbf041debef001d1b5c317e15ca3dee3c3') { 'MATCH' } else { 'NO MATCH' }
+  Windows cmd:        certutil -hashfile "VarroPOS-1.0.27.dmg" SHA256 | findstr /x /i /c:"054bf09a3fb032ef27e8c259e1f5c0dbf041debef001d1b5c317e15ca3dee3c3" >nul && echo MATCH || echo NO MATCH
+  Mac Terminal:       [ "$(shasum -a 256 'VarroPOS-1.0.27.dmg' | cut -c1-64)" = '054bf09a3fb032ef27e8c259e1f5c0dbf041debef001d1b5c317e15ca3dee3c3' ] && echo MATCH || echo 'NO MATCH'
+
+VarroPOS Setup 1.0.27.exe.blockmap
+  Windows update file (blockmap), 166,567 bytes
+  sha256 : 0e647d9410b3737810ce64bb0692b27db3d08d233fd3661a37a31556841d45b2
+  to read: 0e647d94 10b37378 10ce64bb 0692b27d b3d08d23 3fd3661a 37a31556 841d45b2
+  Windows PowerShell: if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'VarroPOS Setup 1.0.27.exe.blockmap').Hash -eq '0e647d9410b3737810ce64bb0692b27db3d08d233fd3661a37a31556841d45b2') { 'MATCH' } else { 'NO MATCH' }
+  Windows cmd:        certutil -hashfile "VarroPOS Setup 1.0.27.exe.blockmap" SHA256 | findstr /x /i /c:"0e647d9410b3737810ce64bb0692b27db3d08d233fd3661a37a31556841d45b2" >nul && echo MATCH || echo NO MATCH
+  Mac Terminal:       [ "$(shasum -a 256 'VarroPOS Setup 1.0.27.exe.blockmap' | cut -c1-64)" = '0e647d9410b3737810ce64bb0692b27db3d08d233fd3661a37a31556841d45b2' ] && echo MATCH || echo 'NO MATCH'
+
+latest.yml
+  Windows update file (latest.yml), 348 bytes
+  sha256 : 4096b24253a4e4d30c0a8e974ebeb00b20f9d2eb3cee37bdfa6f4f00a9e1054f
+  to read: 4096b242 53a4e4d3 0c0a8e97 4ebeb00b 20f9d2eb 3cee37bd fa6f4f00 a9e1054f
+  Windows PowerShell: if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'latest.yml').Hash -eq '4096b24253a4e4d30c0a8e974ebeb00b20f9d2eb3cee37bdfa6f4f00a9e1054f') { 'MATCH' } else { 'NO MATCH' }
+  Windows cmd:        certutil -hashfile "latest.yml" SHA256 | findstr /x /i /c:"4096b24253a4e4d30c0a8e974ebeb00b20f9d2eb3cee37bdfa6f4f00a9e1054f" >nul && echo MATCH || echo NO MATCH
+  Mac Terminal:       [ "$(shasum -a 256 'latest.yml' | cut -c1-64)" = '4096b24253a4e4d30c0a8e974ebeb00b20f9d2eb3cee37bdfa6f4f00a9e1054f' ] && echo MATCH || echo 'NO MATCH'

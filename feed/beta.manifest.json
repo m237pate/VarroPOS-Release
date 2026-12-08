@@ -3,20 +3,20 @@
   "product": "varropos",
   "channel": "beta",
   "platform": "win32",
-  "version": "1.0.26",
-  "seq": 15,
-  "ymlSha512": "/9CNxsxlBtIHMMyOk9mDtS/VLnML9sJdKE4wGSGmJZBjKCH/3KsQn3KsfwHAe74UqWFCtm7aVrmhVpYU65FCrw==",
+  "version": "1.0.27",
+  "seq": 16,
+  "ymlSha512": "dIuCn+13n005dSFfGeJtAfQz51R8sB1cxRQblWEHiHOeb4qSYMnUgOHtiWUmz+8il7/7uQkL4MRY2LWNuBpyGw==",
   "files": [
     {
-      "url": "https://github.com/m237pate/VarroPOS-Release/releases/download/v1.0.26/VarroPOS-Setup-1.0.26.exe",
-      "sha512": "wIopyInYrVOGkvEGbVjJ7AKatD1tenEKK3gCbOSWBcTBNEkRlFQU0Q+HrcB+u0i00Pb/pZKKlDln2uxj9f12Hw==",
-      "size": 158389549
+      "url": "https://github.com/m237pate/VarroPOS-Release/releases/download/v1.0.27/VarroPOS-Setup-1.0.27.exe",
+      "sha512": "YESC2dYb3mqfueTB3tUlhh31MFyMFNJ7H1+Apdv/JF1LqKCDiHiJFtdfkq1KZHkl/sQEy/c4T11o71kggkdfFA==",
+      "size": 158387355
     }
   ],
-  "issuedAt": "2026-11-25T17:49:46.758Z",
-  "expiresAt": "2027-02-23T17:49:46.758Z",
+  "issuedAt": "2026-12-08T19:59:31.973Z",
+  "expiresAt": "2027-03-08T19:59:31.973Z",
   "impact": "money",
   "revokedKeyIds": [],
-  "gitSha": "4188256e",
+  "gitSha": "07c7e405",
   "migrationTip": null
 }

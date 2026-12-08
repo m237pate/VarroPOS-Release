@@ -3,7 +3,7 @@
   "signatures": [
     {
       "keyId": "varro-2026-09-12-a",
-      "sig": "oOLU86oYZsR+Kxv7vUsxITqEFE+k+IS7NWwY/C0n346WcYx936pC2e3ZoOsNmbSycc/fJyoWLiomaLmd4fyQBQ=="
+      "sig": "HAUCqWmikpm6QXCD6WmPYQNMUCzx7blT31BjZ0dDbJyzgN3lpwt66RL69hdn5wcwSCj91APVDCURgEqYEFH5BA=="
     }
   ]
 }

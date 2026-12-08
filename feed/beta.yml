@@ -1,8 +1,8 @@
-version: '1.0.26'
+version: '1.0.27'
 files:
-  - url: 'https://github.com/m237pate/VarroPOS-Release/releases/download/v1.0.26/VarroPOS-Setup-1.0.26.exe'
-    sha512: 'wIopyInYrVOGkvEGbVjJ7AKatD1tenEKK3gCbOSWBcTBNEkRlFQU0Q+HrcB+u0i00Pb/pZKKlDln2uxj9f12Hw=='
-    size: 158389549
-path: 'https://github.com/m237pate/VarroPOS-Release/releases/download/v1.0.26/VarroPOS-Setup-1.0.26.exe'
-sha512: 'wIopyInYrVOGkvEGbVjJ7AKatD1tenEKK3gCbOSWBcTBNEkRlFQU0Q+HrcB+u0i00Pb/pZKKlDln2uxj9f12Hw=='
-releaseDate: '2026-11-19T23:07:33.963Z'
+  - url: 'https://github.com/m237pate/VarroPOS-Release/releases/download/v1.0.27/VarroPOS-Setup-1.0.27.exe'
+    sha512: 'YESC2dYb3mqfueTB3tUlhh31MFyMFNJ7H1+Apdv/JF1LqKCDiHiJFtdfkq1KZHkl/sQEy/c4T11o71kggkdfFA=='
+    size: 158387355
+path: 'https://github.com/m237pate/VarroPOS-Release/releases/download/v1.0.27/VarroPOS-Setup-1.0.27.exe'
+sha512: 'YESC2dYb3mqfueTB3tUlhh31MFyMFNJ7H1+Apdv/JF1LqKCDiHiJFtdfkq1KZHkl/sQEy/c4T11o71kggkdfFA=='
+releaseDate: '2026-12-08T19:54:42.554Z'
